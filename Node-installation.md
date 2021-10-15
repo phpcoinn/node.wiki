@@ -1,6 +1,6 @@
 # Requirements
 
-* PHP version 7.2 with extensions: gmp, bcmapt, curl, mysql or sqlite
+* PHP version 7.2 with extensions: gmp, bcmath, curl, mysql or sqlite
 * Web server: Apache, Nginx or Built in PHP server
 * Database: Mysql or Sqlite
 * External IP address
