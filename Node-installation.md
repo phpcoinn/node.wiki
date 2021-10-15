@@ -13,7 +13,7 @@ Automatic install is intended for clean systems, for example on Linux VPS (Virtu
 
 Open terminal and execute following script:
 
-    curl -s https://phpcoin.net/doc/install/install_node.sh | bash
+    curl -s https://raw.githubusercontent.com/phpcoinn/node/main/scripts/install_node.sh | bash
 
 This script with automatically download all required packages, install Apache web server and MySQL database, download node source, configure and start. 
 
