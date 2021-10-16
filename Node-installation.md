@@ -35,7 +35,7 @@ _Will be available soon..._
 ```
 mkdir /var/www/phpcoin
 cd /var/www/phpcoin
-git clone https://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@github.com/phpcoinn/testnet.git .
+git clone https://github.com/phpcoinn/node .
 ```
 ### Install and configure web server
 
