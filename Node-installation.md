@@ -136,5 +136,21 @@ By enabling generator node will be available for standalone client miners and wi
 
 Generator will receive 10% of block reward if connected miner mine a new block.
 
+## Update node
+
+There are three types of node updates:
+* **Hard update** which is update to the core of the blockchain which is indicated by version in block. 
+This update is mandatory for node owners in order to keep node running. This kind of update will always be announced in advance and must be executed before reaching assigned block. This is done by pulling assigned git version.
+* **Soft update** is update in node code which is not important for blockchain, but is realated to performance and security improvements.
+This update is not mandatory and can be performed anytime by pulling new revision from github.
+* **Apps update** is automatic update of node apps which is performed as soon as there is change in apps in repository. It is done by apps consensus mechanism in node background process.
+
+Node is update executing following commands in folder
+
+```
+git reset --hard HEAD
+git pull
+php cli/util.php download-apps
+```
 
 
