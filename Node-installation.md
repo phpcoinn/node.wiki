@@ -145,7 +145,7 @@ This update is mandatory for node owners in order to keep node running. This kin
 This update is not mandatory and can be performed anytime by pulling new revision from github.
 * **Apps update** is automatic update of node apps which is performed as soon as there is change in apps in repository. It is done by apps consensus mechanism in node background process.
 
-Node is update executing following commands in folder
+Node is updated executing following commands in folder
 
 ```
 git reset --hard HEAD
