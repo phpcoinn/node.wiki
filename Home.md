@@ -7,3 +7,5 @@
 * Building wallet and miner
 
 ## For users
+
+* Import blockchain
