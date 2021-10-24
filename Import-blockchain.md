@@ -24,7 +24,7 @@ php cli/util.php importchain tmp/blockchain.txt
 ```
 Blockchain will be updated from current node block. 
 
-In case of clean database, nod admin can before import clear all database with:
+If want to import from start, node admin can before import clear all database with:
 
 ```
 php cli/util.php clean
