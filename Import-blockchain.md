@@ -22,10 +22,11 @@ and import blockchain:
 cd /var/www/phpcoin
 php cli/util.php importchain tmp/blockchain.txt
 ```
-Blockchain will be updated from current node block. 
+Blockchain will be updated from current node block.
 
 If want to import from start, node admin can before import clear all database with:
 
 ```
 php cli/util.php clean
 ```
+
