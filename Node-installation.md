@@ -148,7 +148,6 @@ This update is not mandatory and can be performed anytime by pulling new revisio
 Node is updated executing following commands in folder
 
 ```
-git reset --hard HEAD
 git pull
 php cli/util.php download-apps
 ```
