@@ -8,6 +8,6 @@
 * Building wallet and miner
 
 ## For users
-* GUI Wallet
+* [GUI Wallet](GUI-Wallet)
 * Command line miner
 * Command line wallet
