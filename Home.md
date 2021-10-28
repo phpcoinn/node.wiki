@@ -4,8 +4,10 @@
 
 * [Node installation](Node-installation)
 * [Node administration](Node-administration)
+* [Import blockchain](Import-blockchain)
 * Building wallet and miner
 
 ## For users
-
-* [Import blockchain](Import-blockchain)
+* GUI Wallet
+* Command line miner
+* Command line wallet
