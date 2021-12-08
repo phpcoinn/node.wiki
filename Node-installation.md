@@ -139,7 +139,9 @@ Generator will receive 10% of block reward if connected miner mine a new block.
 #### Node automatic update
 
 Install script will setup automatic node update process if there is new version on github.
+
 Update script is cron job which periodically check for update and execute git pull
+
 Admin can start node update manually executing util command:
 
 ```
