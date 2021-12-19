@@ -47,6 +47,7 @@ unzip blockchain.sql.zip
 ```
 and restore blockchain:
 ```
+cd /var/www/phpcoin
 php cli/util.php importdb tmp/blockchain.sql
 ```
 Please note that this will restore databasa as is, without verification.
