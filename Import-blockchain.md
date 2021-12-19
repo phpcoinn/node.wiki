@@ -30,3 +30,29 @@ If want to import from start, node admin can before import clear all database wi
 php cli/util.php clean
 ```
 
+## Restore blockchain database
+
+Blockchain for PHPCoin is stored in MySQL database, so it can be easy restored on node
+
+Download latest backup file from: https://phpcoin.net/download/blockchain.sql.zip
+
+```
+cd /var/www/phpcoin/tmp
+wget https://phpcoin.net/download/blockchain.sql.zip
+```
+Extract zip archive:
+
+```
+unzip blockchain.sql.zip
+```
+and restore blockchain:
+```
+php cli/util.php importdb tmp/blockchain.sql
+```
+Please note that this will restore databasa as is, without verification.
+
+If you want to check and verify blocks execute command:
+
+```
+php cli/util.php verify-blocks
+```
