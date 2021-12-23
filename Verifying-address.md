@@ -1,4 +1,4 @@
-For every user to start mining PHPCoin (except pool mining) he need to have [created](Creating-address) and validated address on blockchain.
+For every user to start mining PHPCoin (except pool mining) he need to have created and validated address on blockchain.
 
 To create address check [Create new address](Creating-address).
 
