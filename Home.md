@@ -8,7 +8,7 @@
 * Building wallet and miner
 
 ## For users
-* Getting started
+* [Creating and validating address](Address-verify)
 * [GUI Wallet](GUI-Wallet)
 * Command line miner
 * Command line wallet
