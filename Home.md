@@ -8,8 +8,8 @@
 * Building wallet and miner
 
 ## For users
-* [Creating address](Creating address)
-* [Verifying address](Verifying address)
+* [Creating address](Creating-address)
+* [Verifying address](Verifying-address)
 * [GUI Wallet](GUI-Wallet)
 * Command line miner
 * Command line wallet
