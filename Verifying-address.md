@@ -1,6 +1,6 @@
-For every user to start mining PHPCoin (except pool mining) he need to have created and validated address on blockchain.
+For every user to start mining PHPCoin (except pool mining) he need to have [created](Creating-address) and validated address on blockchain.
 
-To create address check Create new address.
+To create address check [Create new address](Creating-address).
 
 Each address on blockchain is stored in accounts table with address and public key.
 When first time is address appear on blockchain it is unverified (without public key). For example if someone make transaction first time to that address.
