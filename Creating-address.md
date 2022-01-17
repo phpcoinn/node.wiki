@@ -52,8 +52,15 @@ Then wallet can be accessed through command
 cd node/utils
 php wallet.php
 ```
+## Generate address through node API
 
+On each node is available API which can be used to generate account.
 
+Simply visit url:
+
+[https://node1.phpcoin.net/api.php?q=generateAccount](https://node1.phpcoin.net/api.php?q=generateAccount)
+
+and write down generated data.
 
 
 
