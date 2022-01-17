@@ -4,7 +4,21 @@ Address can be created im many different ways:
 * in standalone CLI or GUI wallet
 * through code or node API
 
-## Create address in online wallet.
+## Create address in online wallet
 
 Online wallet is available on official node  [https://wallet.phpcoin.net/apps/wallet](https://wallet.phpcoin.net/apps/wallet) or on other nodes configured as wallet.
+
+Visit wallet and click on link "Create new address" or directly on [link](https://wallet.phpcoin.net/apps/wallet/login.php?action=signup).
+
+Note and copy (or write down) generated data.
+
+**Most important is that generated public key is never given or revealed to other party. It must be stored securely somewhere.**
+**Without private key account can not be restored.**
+
+
+
+
+
+
+
 
