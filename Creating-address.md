@@ -15,6 +15,21 @@ Note and copy (or write down) generated data.
 **Most important is that generated public key is never given or revealed to other party. It must be stored securely somewhere.**
 **Without private key account can not be restored.**
 
+## Address in standalone wallet
+
+User can create address (and account) in his own system (standalone).
+
+For that user need to download CLI or GUI wallet for his system.
+
+CLI is wallet without user interface which is executed in console.
+When download wallet, user start it with command:
+
+phpcoin-wallet
+
+On start wallet with automaticaly create account and address. Account data is then stored on user system. If user wants wallet can be encrypted also.
+
+
+
 
 
 
