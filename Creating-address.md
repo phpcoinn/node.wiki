@@ -6,5 +6,5 @@ Address can be created im many different ways:
 
 ## Create address in online wallet.
 
-Online wallet is available on official node  [https//wallet.phpcoin.net/apps/wallet](https//wallet.phpcoin.net/apps/wallet) or on other nodes configured as wallet.
+Online wallet is available on official node  [https://wallet.phpcoin.net/apps/wallet](https://wallet.phpcoin.net/apps/wallet) or on other nodes configured as wallet.
 
