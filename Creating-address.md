@@ -42,12 +42,17 @@ While standalone CLI or GUI wallet are only available for supported systems, acc
 
 User need to download or clone PHPCoin source code. 
 
+```
 git clone https://github.com/phpcoinn/node
+```
 
 Then wallet can be accessed through command
 
+```
 cd node/utils
 php wallet.php
+```
+
 
 
 
