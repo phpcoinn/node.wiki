@@ -36,6 +36,21 @@ On start wallet with automaticaly create account and address. Account data is th
 This us standalone desktop application with versions for Windows and Linux. It has also integrated miner.
 With starting wallet if not found it will create account and address and store it in user system. Address is available and visible in header of application.
 
+## Generate address through code
+
+While standalone CLI or GUI wallet are only available for supported systems, account can be also created on any system that is able to run php.
+
+User need to download or clone PHPCoin source code. 
+
+git clone https://github.com/phpcoinn/node
+
+Then wallet can be accessed through command
+
+cd node/utils
+php wallet.php
+
+
+
 
 
 
