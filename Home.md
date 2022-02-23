@@ -13,3 +13,4 @@
 * [GUI Wallet](GUI-Wallet)
 * Command line miner
 * Command line wallet
+* [Masternodes](Masternodes)
