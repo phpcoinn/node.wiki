@@ -1,22 +1,32 @@
 ## Create masternode address
 
-Create and verify new account which address will identify masternode on network.
+[Create](/Creating-address) and [verify](/Verifying-address) new account which address will identify masternode on network.
 
 ## Configure node as masternode
 
-Install and configure node.
+[Install](/Node-installation) and configure node.
+
 Wait node to sync and appear on network (in peers).
+
 Open node config file and setup masternode keys and enable masternode:
 
-...
+```
+$_config['masternode']=true;
+$_config['masternode_public_key']="...";
+$_config['masternode_private_key']="...";
+```
 
 ## Start masternode
 
 Open wallet cli or standalone and execute command:
 
-...
+```
+php utils/wallet.php masternode-create <masternode_address>
+```
 
-New transaction will be added to mempool and mined in next block. After that masternode will be added to list and start receiving rewards.
+New transaction will be added to mempool and mined in next block. 
+
+After that masternode will be added to list and start receiving rewards.
 
 ## Check masternode
 
@@ -27,6 +37,8 @@ You can check your masternode status in list in any of peers or in admin page of
 Masternode can be removed only if was running some time (10000 blocks).
 For removing masternode you must open wallet for masternode account and execute command:
 
-...
+```
+php utils/wallet.php masternode-remove <payoutaddress>
+```
 
 
