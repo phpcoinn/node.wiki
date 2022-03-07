@@ -1,10 +1,10 @@
 ## Create masternode address
 
-[Create](Creating-address) and [verify](/Verifying-address) new account which address will identify masternode on network.
+[Create](Creating-address) and [verify](Verifying-address) new account which address will identify masternode on network.
 
 ## Configure node as masternode
 
-[Install](/Node-installation) and configure node.
+[Install](Node-installation) and configure node.
 
 Wait node to sync and appear on network (in peers).
 
