@@ -1,6 +1,6 @@
 ## Create masternode address
 
-[Create](/Creating-address) and [verify](/Verifying-address) new account which address will identify masternode on network.
+[Create](Creating-address) and [verify](/Verifying-address) new account which address will identify masternode on network.
 
 ## Configure node as masternode
 
