@@ -8,7 +8,7 @@
 
 Wait node to sync and appear on network (in peers).
 
-Open node config file and setup masternode keys and enable masternode:
+Open node config file (default: /var/www/phpcoin/config/config.inc.php) and setup masternode keys and enable masternode:
 
 ```
 $_config['masternode']=true;
