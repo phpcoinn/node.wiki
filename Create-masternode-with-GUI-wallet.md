@@ -1,4 +1,6 @@
-# Requirements
+Here are instructions for starting masternode from GUI wallet.
+
+## Requirements
 
 You need a GUI wallet with an address with more than 10000 coins in balance. 
 
@@ -20,6 +22,8 @@ Each masternode needs to have its own node with public ip and masternode address
 From the wallet go to File -> New. File dialog will open. Enter the name of the wallet (for example my_masternode.dat) and click Save. 
 
 That will be your masternode wallet. 
+
+Go to receive tab, and copy masternode address public key and private key. You will need it later to configure node server.
 
 Automatically you will be switched to this wallet. 
 
@@ -67,6 +71,8 @@ You will see that your wallet balance is now reduced by 10000 coins and in the m
 ## Configure masternode on node server
 
 Now you need to go to your node server and configure the masternode address. 
+
+Log in to your server. You need to open node config file, by default X and fill config section with masternode address public key and private key you prevously written down.
 
 After that masternode will start receiving rewards. 
 
