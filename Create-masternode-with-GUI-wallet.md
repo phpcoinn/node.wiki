@@ -72,7 +72,15 @@ You will see that your wallet balance is now reduced by 10000 coins and in the m
 
 Now you need to go to your node server and configure the masternode address. 
 
-Log in to your server. You need to open node config file, by default X and fill config section with masternode address public key and private key you prevously written down.
+Log in to your server. 
+
+Open node config file (default: /var/www/phpcoin/config/config.inc.php) and setup masternode keys and enable masternode:
+
+```
+$_config['masternode']=true;
+$_config['masternode_public_key']="...";
+$_config['masternode_private_key']="...";
+```
 
 After that masternode will start receiving rewards. 
 
