@@ -82,15 +82,26 @@ Node does not need to have a configured address to accept hosting of other apps.
 
 Just execute this command to create a main folder (for older nodes). Newer will have that folder created already.
 
+```
+php cli/util.php propagate-dapps
+```
+
 For other nodes who want to update other apps it is also done automatically when node owners push their apps or can be do manually with command:
 
-...
+```
+php cli/util.php download-dapps <dapps_address>
+```
 
 ## Functions
 
-Because app is isolated from underlying node it can not access to its system, so for some of standard functionality there are helper functions which can be used in apps code:
+Because app is isolated from underlying node it can not access to its system, so for some of standard functionality there are helper functions which can be used in apps code. 
 
-...
+These functions are located in file `dapps.functions.php` and can be used in code.
+
+As functionlaity extends there will be more and more functionality built in dapps execution.
+
+
+
 
 
 
