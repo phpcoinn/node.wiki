@@ -13,14 +13,25 @@ One example of their purpose, dapps can represent frontend for interacting with 
 ## Setup and enabling dapps
 
 In order to allow node to publish its own decentralized apps there is a section in the config file to enable it.
+
+```
+/**
+ * Configuration for decentralized apps
+ */
+$_config['dapps']=false;
+$_config['dapps_public_key']="";
+$_config['dapps_private_key']="";
+```
  
-Generate a new account and write down its public and private key.
+Similar as for other configurations, generate a new account and write down its public and private key.
 
 That address will be the address of your app folder on the network.
 
 Then execute command:
 
+```
 php cli/util.php propagate-dapps
+```
 
 This will create a new folder named with dapps address, and set permissions.
 
@@ -28,21 +39,33 @@ All files for your app you can create and update in this folder.
 
 ## Updating and publishing
 
-To publish your app dapp address needs to be verified. 
+To publish your app dapps address needs to be verified. 
 
-Then on every update of files in your dapp will be calculated hash and signature and it will be propagated to the network. 
+Then on every update of files in your dapps folder will be calculated hash and signature and it will be propagated to the network. 
 
-Other nodes will check signature with your dapp public and accept to update its own files.
+Other nodes will check signature with your dapps public key and accept to update its own files.
 
-Publishing changes is done automatically but also can be done manually with command.
+Publishing changes is done automatically but also can be done manually with command:
 
+```
 php cli/util.php propagate-dapps
+```
 
-Example commands:
-create file
-publish
+Then your dapp will be available on address:
 
-Then your dapp will be available on address X or X and after few moments on any other node on network.
+`<node_ip_or_hostname>/dapps.php?id=<dapps_address>/<path_to file>`
+
+or:
+
+`<node_ip_or_hostname>/dapps/<dapps_address>/<path_to file>`
+
+and after few moments on any other node on network.
+
+Example:
+
+[https://node1.phpcoin.net/dapps.php?url=PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php](https://node1.phpcoin.net/dapps.php?url=PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php)
+
+[https://node1.phpcoin.net/dapps/PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php](https://node1.phpcoin.net/dapps/PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php)
 
 ## Updating and downloading
 
