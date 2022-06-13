@@ -63,9 +63,9 @@ and after few moments on any other node on network.
 
 Example:
 
-[https://node1.phpcoin.net/dapps.php?url=PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php](https://node1.phpcoin.net/dapps.php?url=PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php)
+[https://node1.phpcoin.net/dapps.php?url=PeC85pqFgRxmevonG6diUwT4AfF7YUPSm3/hello.php](https://node1.phpcoin.net/dapps.php?url=PeC85pqFgRxmevonG6diUwT4AfF7YUPSm3/hello.php)
 
-[https://node1.phpcoin.net/dapps/PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php](https://node1.phpcoin.net/dapps/PuFwa9tb62ibdFfofUzVhFw1jqPeB4D1QM/hello.php)**
+[https://node1.phpcoin.net/dapps/PeC85pqFgRxmevonG6diUwT4AfF7YUPSm3/hello.php](https://node1.phpcoin.net/dapps/PeC85pqFgRxmevonG6diUwT4AfF7YUPSm3/hello.php)**
 
 ** For second url in order to work Rewrite engine must be enabled and configured on node server.
 For new nodes it will be created automaticaly, but for older ones following lines need to be added to Apache config:
