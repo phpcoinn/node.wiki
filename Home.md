@@ -6,6 +6,7 @@
 * [Node administration](Node-administration)
 * [Import blockchain](Import-blockchain)
 * Building wallet and miner
+* [Decentralized Apps (Dapps)](Decentralized-Apps-(Dapps))
 
 ## For users
 * [Creating address](Creating-address)
