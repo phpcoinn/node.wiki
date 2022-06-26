@@ -2,7 +2,7 @@ Each essential process on a node which needs to run as a separate thread will ru
 
 These daemon processes are:
 
-* **sync** - main syncing process wh****ich is responsible to checking and syncing blocks with other peers on network
+* **sync** - main syncing process which is responsible to checking and syncing blocks with other peers on network
 * **miner** - node miner process which allows node owner to mine blocks and earn rewards
 * **masternode** - process which ensures constant proof of service for node and earn masternode rewards
 * **dapps** - process which is responsible for checking and propagating updates for hosted decentralized apps
