@@ -31,6 +31,8 @@ Daemon is started just by calling its named entry file followed by any optional 
 
 `php cli/sync.php –force`
 
+## Controlling daemons
+
 Daemon process can be checked and controlled via cli or web interface. From cli it can be controlled with commands:
 
 `php cli/<name>.php –-daemon <command>`
