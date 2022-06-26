@@ -48,6 +48,6 @@ Where command can be one of following:
 
 With the same commands daemon processes can be controlled through the web admin interface.
 
- … pic from admin
+![image](https://user-images.githubusercontent.com/86735260/175824284-bcdbb3f7-c80f-48d7-8e1e-1b02ebed7209.png)
 
 If the node owner does not want to run processes automatically on each web request, he can disable them all and configure them to run with cron jobs.
