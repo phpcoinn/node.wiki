@@ -15,4 +15,4 @@
 * Command line miner
 * Command line wallet
 * [Masternodes](Masternodes)
-* [Node-daemon-processes](Node-daemon-processes)
+* [Node daemon processes](Node-daemon-processes)
