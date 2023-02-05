@@ -27,7 +27,7 @@ Address can be verified in few ways:
 5. After that approve new transaction to send back to verifier
 6. Wait transaction to complete
 
-* From GUI wallet
+## From GUI wallet
 
 1. Open GUI wallet
 2. Click on menu Verify...
