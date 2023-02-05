@@ -9,7 +9,7 @@ When that address makes some outgoing transaction it stores its public key in ac
 
 Address can be verified in few ways:
 
-* Using web faucet dapp 
+## Using web faucet dapp 
 
 1. Go to faucet dapp: https://faucet.phpcoin.net/apps/faucet/
 2. Enter your address, fill captcha, and click on button Receive
@@ -18,7 +18,7 @@ Address can be verified in few ways:
 5. Send on transaction to some address (for example back to faucet: PYcFC7BvhJ4queNMwbDuxBGdqSmBvyjXZT)
 6. Wait for transaction to be added to blockchain
 
-* Using verifier dapp
+## Using verifier dapp
 
 1. Open verifier dapp link: [link].
 2. Authenricate or generate new address
