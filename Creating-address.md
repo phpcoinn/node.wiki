@@ -7,9 +7,9 @@ Address can be created im many different ways:
 
 ## Create address in online wallet
 
-Online wallet is available on official node  [https://wallet.phpcoin.net/apps/wallet](https://wallet.phpcoin.net/apps/wallet) or on other nodes configured as wallet.
+Online wallet is available as decentralized app (dapp) on every node. As an example for main node it can be accessed on link:  [https://wallet.phpcoin.net/apps/wallet](https://wallet.phpcoin.net/apps/wallet).
 
-Visit wallet and click on link "Create new address" or directly on [link](https://wallet.phpcoin.net/apps/wallet/login.php?action=signup).
+Visit wallet and click on link "Authenticate" and then "Create new address".
 
 Note and copy (or write down) generated data.
 
@@ -24,12 +24,12 @@ For that user need to download CLI or GUI wallet for his system.
 
 ### CLI wallet
 
-CLI is wallet without user interface which is executed in console. It is available only for Linux (Ubuntu 20.04).
-When download wallet, user start it with command:
+CLI is wallet without user interface which is executed in console. It is available only for Linux (Ubuntu 20.04) on [link](https://phpcoin.net/download/phpcoin-wallet)
+After downloading wallet, start it with command:
 
-phpcoin-wallet
+`./phpcoin-wallet`
 
-On start wallet with automaticaly create account and address. Account data is then stored on user system. If user wants wallet can be encrypted also.
+On start, wallet with automaticaly create account and address. Account data is then stored on user system. If user wants wallet can be encrypted also.
 
 ## GUI wallet
 
