@@ -25,7 +25,15 @@ For that user need to download CLI or GUI wallet for his system.
 ### CLI wallet
 
 CLI is wallet without user interface which is executed in console. It is available only for Linux (Ubuntu 20.04) on [link](https://phpcoin.net/download/phpcoin-wallet)
-After downloading wallet, start it with command:
+After downloading wallet:
+
+`wget https://phpcoin.net/download/phpcoin-wallet`
+
+make it executable:
+
+`chmod +x phpcoin-wallet`
+
+and start it with command:
 
 `./phpcoin-wallet`
 
