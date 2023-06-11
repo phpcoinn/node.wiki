@@ -20,7 +20,7 @@ Address can be verified in few ways:
 
 ## Using verifier dapp
 
-1. Open verifier dapp link: [link].
+1. Open verifier dapp link: https://main1.phpcoin.net/dapps.php?url=PeC85pqFgRxmevonG6diUwT4AfF7YUPSm3/verifier.
 2. Authenricate or generate new address
 3. Click on request to receive some amount from verifier address.
 4. Wait transaction to complete and click Next
