@@ -1,7 +1,7 @@
 # Requirements
 
 * PHP version 7.2 with extensions: gmp, bcmath, curl, mysql or sqlite
-* Web server: Apache, Nginx or Built in PHP server
+* Web server: Apache or Nginx
 * Database: Mysql 8.0 or MariaDb 10
 * External IP address
 
@@ -60,14 +60,38 @@ a2ensite phpcoin
 service apache2 restart
 ```
 #### Nginx
-_Will be available soon..._
-#### PHP builtin
-_Will be available soon..._
-### Install and configure database server
-#### Mysql
-Install mysql server package and php extension:
+For nginx here is server configuration:
+```
+server {
+    listen 80;
+    server_name default_server;
+    root /var/www/phpcoin/web;
 
-    apt install mysql-server php-mysql -y
+    index index.html index.htm index.php;
+
+    rewrite ^/dapps/(.*)$ /dapps.php?url=$1 break;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location ~ \.php$ {
+        add_header X-uri "$uri";
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
+     }
+
+    location ~ /\.ht {
+        deny all;
+    }
+}
+```
+
+### Install and configure database server
+#### Mariadb
+Install Mariadb server package and php extension:
+
+    apt install mariadb-server php-mysql -y
 Define DB settings:
 ```
 export DB_NAME=phpcoin
