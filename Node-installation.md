@@ -138,7 +138,7 @@ $_config['miner_private_key']="";
 ```
 After node is synced and there are peers conencted to node miner will start as server process.
 
-This miner will receive 90% of block reward if mine a new block.
+This miner will receive 30% of block reward if mine a new block.
 
 #### Setup node generator
 
@@ -160,28 +160,12 @@ Generator will receive 10% of block reward if connected miner mine a new block.
 
 Install script will setup automatic node update process if there is new version on github.
 
-Update script is cron job which periodically check for update and execute git pull
+Update script is job which periodically check for update and execute git pull
 
 Admin can start node update manually executing util command:
 
 ```
 php cli/util.php update
-```
-
-## Update node apps
-
-There are three types of node updates:
-* **Hard update** which is update to the core of the blockchain which is indicated by version in block. 
-This update is mandatory for node owners in order to keep node running. This kind of update will always be announced in advance and must be executed before reaching assigned block. This is done by pulling assigned git version.
-* **Soft update** is update in node code which is not important for blockchain, but is realated to performance and security improvements.
-This update is not mandatory and can be performed anytime by pulling new revision from github.
-* **Apps update** is automatic update of node apps which is performed as soon as there is change in apps in repository. It is done by apps consensus mechanism in node background process.
-
-Node is updated executing following commands in folder
-
-```
-git pull
-php cli/util.php download-apps
 ```
 
 
