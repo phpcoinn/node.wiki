@@ -49,8 +49,8 @@ Create new Apache virtual host config `/etc/apache2/sites-available/phpcoin.conf
 <VirtualHost *:80>
         ServerAdmin webmaster@localhost
         DocumentRoot /var/www/phpcoin/web
-        ErrorLog ${APACHE_LOG_DIR}/error.log
-        CustomLog ${APACHE_LOG_DIR}/access.log combined
+        RewriteEngine on
+        RewriteRule ^/dapps/(.*)$ /dapps.php?url=$1
 </VirtualHost>
 ```
 Disable default site and enable new config:
