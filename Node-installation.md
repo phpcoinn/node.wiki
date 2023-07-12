@@ -29,8 +29,8 @@ Docker images are avaialble on https://hub.docker.com/u/phpcoin
 ### Update system
     apt update
 ### Install necessary software packages, PHP with modules
-    apt install apache2 php libapache2-mod-php php-mysql php-gmp php-bcmath php-curl -y
-    apt install mysql-server -y
+    apt install apache2 php libapache2-mod-php php-mysql php-gmp php-bcmath php-curl unzip -y
+    apt install mariadb-server -y
 ### Download and install PHPCoin node
 ```
 mkdir /var/www/phpcoin
@@ -41,7 +41,7 @@ git clone https://github.com/phpcoinn/node .
 
 Chose which server you want to use and execute following script accordingly:
 
-#### Apache (recommnded)
+#### Apache (recommended)
 
 Create new Apache virtual host config `/etc/apache2/sites-available/phpcoin.conf` with content:
     
