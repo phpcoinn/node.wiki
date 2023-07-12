@@ -112,24 +112,20 @@ sed -i "s/ENTER-DB-NAME/$DB_NAME/g" config/config.inc.php
 sed -i "s/ENTER-DB-USER/$DB_USER/g" config/config.inc.php
 sed -i "s/ENTER-DB-PASS/$DB_PASS/g" config/config.inc.php
 ```
-#### Sqlite
-_Will be available soon..._
+
 ### Configure PHP coin node and start
 Set web server folders and permissions:
 ```
 mkdir tmp
-chown -R www-data:www-data tmp
-chown -R www-data:www-data web/apps
+mkdir dapps
+chown -R www-data:www-data .
 ```
 Get external IP and open once web page to initialize blockchain:
 ```
 export IP=$(curl -s http://whatismyip.akamai.com/)
 curl "http://$IP" > /dev/null 2>&1
 ```
-Synchronize apps from repository server:
-```
-php cli/util.php download-apps
-```
+
 #### Setup node miner
 
 1. Wait node to fully sync blockchain
