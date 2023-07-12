@@ -15,14 +15,14 @@ Open terminal and execute following script:
 
     curl -s https://raw.githubusercontent.com/phpcoinn/node/main/scripts/install_node.sh | bash
 
-This script with automatically download all required packages, install Apache web server and MySQL database, download node source, configure and start. 
+This script with automatically download all required packages, install Apache web server and MariaDb database, download node source, configure and start. 
 
 What this script does is explained in detail on Manual install
 
 
 ## Docker container
 
-_Will be available soon..._
+Docker images are avaialble on https://hub.docker.com/u/phpcoin
 
 ## Manual install
 
