@@ -2,7 +2,7 @@
 
 * PHP version 7.2 with extensions: gmp, bcmath, curl, mysql or sqlite
 * Web server: Apache, Nginx or Built in PHP server
-* Database: Mysql 8.0 or Sqlite
+* Database: Mysql 8.0 or MariaDb 10
 * External IP address
 
 # Installation
