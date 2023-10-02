@@ -41,7 +41,7 @@ On start, wallet with automaticaly create account and address. Account data is t
 
 ## GUI wallet
 
-This us standalone desktop application with versions for Windows and Linux. It has also integrated miner.
+This is standalone desktop application with versions for Windows and Linux. It has also integrated miner.
 With starting wallet if not found it will create account and address and store it in user system. Address is available and visible in header of application.
 
 ## Generate address through code
@@ -66,7 +66,7 @@ On each node is available API which can be used to generate account.
 
 Simply visit url:
 
-[https://node1.phpcoin.net/api.php?q=generateAccount](https://node1.phpcoin.net/api.php?q=generateAccount)
+[https://main1.phpcoin.net/api.php?q=generateAccount](https://main1.phpcoin.net/api.php?q=generateAccount)
 
 and write down generated data.
 
