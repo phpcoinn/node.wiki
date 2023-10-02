@@ -2,7 +2,7 @@ Here are instructions for starting masternode from GUI wallet.
 
 ## Requirements
 
-You need a GUI wallet with an address with more than 10000 coins in balance. 
+You need a GUI wallet with an address with more than current masternode collateral in balance. 
 
 Install node on remote server.
 
@@ -50,6 +50,12 @@ Wait one block until the transaction becomes confirmed.
 
 Your address is now verified.
 
+Alternatively, you can use verifier dapp
+
+https://main1.phpcoin.net/dapps.php?url=PeC85pqFgRxmevonG6diUwT4AfF7YUPSm3/verifier
+
+where you can in easy process complete verification process.
+
 ## Create masternode
 
 When your masternode address is verified, you need to switch back to your main address. 
@@ -62,11 +68,11 @@ Go to masternodes and in the right section create masternode, enter masternode a
 
 If all conditions are satisfied new special transaction will be created and submitted to the network. 
 
-This transaction will transfer collateral of 10000 coins from your main wallet to the masternode address. 
+This transaction will transfer collateral amount from your main wallet to the masternode address. 
 
 In the home tab there will be a new pending transaction. Wait for one block until the transaction becomes confirmed. 
 
-You will see that your wallet balance is now reduced by 10000 coins and in the masternodes tab in the right section there will be an entry with your new masternode address and balance.
+You will see that your wallet balance is now reduced by collateral amount and in the masternodes tab in the right section there will be an entry with your new masternode address and balance.
 
 ## Configure masternode on node server
 
@@ -88,7 +94,7 @@ After that masternode will start receiving rewards.
 
 Now you can switch to your masternode wallet. Go to file -> open, select other file ( my_masternode.dat) and click open. 
 
-Now the wallet will load your masternode address and you will see a balance here with 10000 coins. 
+Now the wallet will load your masternode address and you will see current balance. 
 
 In tab masternodes you will see in the right section that this wallet is masternode and  a now button to remove this masternode.
 
@@ -98,6 +104,6 @@ Enter payout address. This can be any address or your previous wallet address.
 
 A new special transaction will be created and submitted to the network. 
 
-This transaction will reduce your masternode address by 10000 coins and send them to the payout address. 
+This transaction will reduce your masternode address by collateral amount and send them to the payout address. 
 
 When a transaction is confirmed, masternode will be removed from the list and stop receiving rewards.
