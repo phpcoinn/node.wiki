@@ -23,7 +23,7 @@ Open wallet cli or standalone and execute command:
 ```
 php utils/wallet.php masternode-create <masternode_address>
 ```
-This command will create special type of transaction which will send 10000 coins from wallet to masternode address.
+This command will create special type of transaction which will send collateral amount from wallet to masternode address.
 
 New transaction will be added to mempool and mined in next block. 
 
@@ -35,7 +35,7 @@ You can check your masternode status in list in any of peers or in admin page of
 
 ## Remove masternode
 
-Masternode can be removed only if was running some time (10000 blocks).
+Masternode can be removed only if was running some time (30 days).
 For removing masternode you must open wallet for masternode account and execute command:
 
 ```
