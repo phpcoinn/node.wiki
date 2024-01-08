@@ -5,6 +5,8 @@ Blockchain snapshot is created daily on main node.
 
 Download latest snapshot file from: https://phpcoin.net/download/blockchain.zip
 
+(_For testnet archive file is: https://phpcoin.net/download/blockchain-testnet.sql.zip_)
+
 ```
 cd /var/www/phpcoin/tmp
 wget https://phpcoin.net/download/blockchain.zip
