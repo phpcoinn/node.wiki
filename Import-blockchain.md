@@ -37,7 +37,7 @@ Blockchain for PHPCoin is stored in MySQL database, so it can be easy restored o
 Download latest backup file from: https://phpcoin.net/download/blockchain.sql.zip
 
 ```
-cd /var/www/phpcoin/tmp
+cd /var/www/phpcoin
 wget https://phpcoin.net/download/blockchain.sql.zip
 ```
 Extract zip archive:
@@ -48,9 +48,11 @@ unzip blockchain.sql.zip
 and restore blockchain:
 ```
 cd /var/www/phpcoin
-php cli/util.php importdb tmp/blockchain.sql
+php cli/util.php importdb blockchain.sql
+rm blockchain.sql
+rm blockchain.sql.zip
 ```
-Please note that this will restore databasa as is, without verification.
+Please note that this will restore database as is, without verification.
 
 If you want to check and verify blocks execute command:
 
