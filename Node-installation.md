@@ -17,6 +17,10 @@ Open terminal and execute following script:
 
 This script with automatically download all required packages, install Apache web server and MariaDb database, download node source, configure and start. 
 
+For installing testnet node execute following sript:
+```
+curl -s https://phpcoin.net/scripts/install_node.sh | bash -s -- --network testnet
+```
 What this script does is explained in detail on Manual install
 
 
