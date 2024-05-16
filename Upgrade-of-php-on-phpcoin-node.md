@@ -129,9 +129,9 @@ docker run -itd --name phpcoin-test -p 91:80 -e EXT_PORT=91 -e NETWORK=testnet -
 ```
 If container was not created with volume then you need to copy back config file to container:
 ```
-docker cp phpcoin-config.inc.php phpcoin/var/www/phpcoin/config.inc.php
+docker cp phpcoin-config.inc.php phpcoin:/var/www/phpcoin/config/config.inc.php
 ```
 for testnet:
 ```
-docker cp phpcoin-test-config.inc.php phpcoin-test/var/www/phpcoin/config.inc.php
+docker cp phpcoin-test-config.inc.php phpcoin-test:/var/www/phpcoin/config/config.inc.php
 ```
