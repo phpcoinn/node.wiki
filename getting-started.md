@@ -40,6 +40,6 @@ When address is generated it is only in user possession until it is not used on 
 
 For many features on blockchain address need to be verified
 
-See: [Creating-address](Creating-address.md)
+See: [Creating-address](Creating-address)
 
-See: [Verifying-address](Verifying-address.md)
+See: [Verifying-address](Verifying-address)
