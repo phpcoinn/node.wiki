@@ -30,7 +30,7 @@ It must be stored securely somewhere.**
 
 ## GUI wallet <a name="gui-wallet"></a>
 
-[GUI wallet](gui-wallet.md) is standalone desktop application with versions for Windows and Linux. 
+[GUI wallet](gui-wallet) is standalone desktop application with versions for Windows and Linux. 
 
 With starting wallet if not found it will create account and address and store it in user system. 
 
@@ -38,7 +38,7 @@ Address is available and visible in header of application.
 
 ## CLI wallet <a name="cli-wallet"></a>
 
-[CLI wallet](cli-wallet.md) is application without user interface which is executed in console. 
+[CLI wallet](cli-wallet) is application without user interface which is executed in console. 
 
 It is available only for Linux (Ubuntu 20.04) 
 on [link](https://phpcoin.net/download/phpcoin-wallet)
@@ -79,7 +79,7 @@ Then wallet can be accessed through command
 cd node/utils
 php wallet.php
 ```
-Or simple executing PHP code using [PHPCoin SDK](phpcoin-sdk.md)
+Or simple executing PHP code using [PHPCoin SDK](phpcoin-sdk)
 
 ```php
 require_once './utils/sdk.php';
@@ -90,7 +90,7 @@ print_r($account);
 
 ## Generate address through node API <a name="api-wallet"></a>
 
-On each node is available [API](api.md) which can be used to generate account.
+On each node is available [API](api) which can be used to generate account.
 
 Simply visit url:
 
