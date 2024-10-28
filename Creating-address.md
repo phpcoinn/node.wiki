@@ -9,7 +9,7 @@ Address can be created im many different ways:
 * [in GUI wallet](#gui-wallet)
 * [in CLI wallet](#cli-wallet)
 * [through PHP code](#code-wallet)
-* through node API
+* [through node API](#api-wallet)
 
 ## Create address in online wallet <a name="online-wallet"></a>
 
